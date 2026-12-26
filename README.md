@@ -10,7 +10,7 @@ Hands-on cybersecurity labs that I build and document in my own isolated virtual
 | 02 | [Nmap network scanning](02-nmap-scanning/) | Easy | Completed |
 | 03 | [Wireshark traffic analysis](03-wireshark-analysis) | Easy | Completed |
 | 04 | [Linux hardening](04-linux-hardening/) | Easy | Completed |
-| 05 | [Web vulnerabilities](05-web-vulnerabilites) (SQL injection and XSS) | Medium | Completed |
+| 05 | [Web vulnerabilities (SQL injection and XSS)](05-web-vulnerabilities/) | Medium | Completed |
 
 ## Tools
 - VirtualBox
